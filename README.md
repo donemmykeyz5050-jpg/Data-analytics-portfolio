@@ -40,3 +40,41 @@ An interactive two-page Power BI dashboard for **Prism Insurance Pvt. Ltd.** ana
 
 ![Prism Insurance Dashboard Page 1](./Screenshot%202026-12-25%20234420.png)
 ![Prism Insurance Dashboard Page 2](./Screenshot%202026-12-25%20234448.png)
+
+# Production Dashboard (Excel)
+
+An interactive Excel dashboard analyzing production costs, unit output, and manager workload using PivotTables, PivotCharts, and Slicers.
+
+## Overview
+This project transforms raw production records into a single-view dashboard for monitoring operational performance across product types, regions, time periods, and managers.
+
+![Production Dashboard Screenshot](Screenshot%202026-12-26%20121948.png)
+
+## Features & Visuals
+* **Interactive Slicers:** Filter the entire dashboard by **Region**, **Gender**, **Age Group**, and **Quarters / Dates**.
+* **Total Production Cost by Product Type:** Compares overall production spend across Automobiles, Electronics, Furniture, and Machinery.
+* **Number of Tasks by Manager:** Ranks managers by task volume to highlight workload distribution.
+* **Total Units Produced by Year/Month:** Tracks monthly production output trends (Oct–Dec 2023 shown in the filtered Q4 view).
+* **Average Production Cost per Unit by Product Type:** Breaks down unit cost efficiency across each product category.
+
+## Key Insights (Q4 2023 View)
+* **Top Cost Drivers:** Automobiles and Machinery account for the highest total production costs, while Electronics has the lowest total spend.
+* **Unit Cost Efficiency:** Machinery (~110.22/unit) and Furniture (~103.78/unit) carry the highest average cost per unit, while Automobiles average lower (~89.36/unit).
+* **Output Trend:** Production volume peaked in **November 2023** (~4,803 units) before dropping in **December** (~2,494 units).
+* **Workload Distribution:** Task allocation is uneven across managers, with **Nancy Grey** handling the most tasks and **Emily Davis** the fewest.
+
+## Workbook Structure
+* `Dashboard` – Interactive reporting view with charts and slicers.
+* `Production Dataset` – Cleaned raw source data.
+* `pivot1` – `pivot4` – Supporting PivotTables powering each visual.
+
+## Tools Used
+* Microsoft Excel (PivotTables, PivotCharts, Slicers)
+
+## How to Use
+1. Download the `.xlsx` file from this repository.
+2. Open it in Microsoft Excel.
+3. Click any slicer button at the top of the `Dashboard` tab to filter the charts dynamically.
+
+## Notes
+* Screenshots and figures in this README reflect a **Qtr4** filtered view—verify exact unrounded values directly in the workbook.
