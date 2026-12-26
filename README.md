@@ -103,7 +103,21 @@ This project transforms raw production records into a single-view dashboard for 
 * **Unit Cost Efficiency:** Machinery (~110.22/unit) and Furniture (~103.78/unit) carry the highest average cost per unit, while Automobiles average lower (~89.36/unit).
 * **Output Trend:** Production volume peaked in **November 2023** (~4,803 units) before dropping in **December** (~2,494 units).
 * **Workload Distribution:** Task allocation is uneven across managers, with **Nancy Grey** handling the most tasks and **Emily Davis** the fewest.
+### Business Recommendations
 
+Based on the production analysis, the following recommendations are proposed:
+
+1. **Control Production Costs:** Review spending on Automobiles and Machinery to identify opportunities for cost reduction without compromising production quality.
+
+2. **Improve Unit Cost Efficiency:** Investigate the high average production costs of Machinery and Furniture to identify opportunities to reduce material, labour and operational expenses.
+
+3. **Investigate Production Decline:** Examine the reasons behind the reduction in production output from November to December and develop strategies to maintain consistent production levels.
+
+4. **Balance Manager Workloads:** Review task distribution among managers to ensure responsibilities are shared effectively and operational efficiency is improved.
+
+5. **Strengthen Production Planning:** Use monthly production trends to improve resource allocation, inventory planning and production scheduling.
+
+6. **Monitor Operational Performance:** Regularly track production costs, output and manager workload to support informed operational decisions.
 ## Workbook Structure
 * `Dashboard` – Interactive reporting view with charts and slicers.
 * `Production Dataset` – Cleaned raw source data.
