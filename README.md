@@ -22,7 +22,9 @@ Explore my data analytics projects:
 An interactive Power BI dashboard analyzing product-level sales, units sold, and profitability to uncover underperforming items and support data-driven inventory and pricing decisions.
 
 ### Key Highlights
-### Business Recommendations
+- Identifies the bottom five products by revenue, quantity sold and profit.
+- Provides insights into product sales performance and profitability.
+- Helps identify products that may require pricing, inventory or marketing adjustments.
 ### Business Recommendations
 
 Based on the analysis presented in the dashboard, the following actions are recommended:
