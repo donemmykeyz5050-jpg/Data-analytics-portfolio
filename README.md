@@ -61,7 +61,22 @@ An interactive two-page Power BI dashboard for **Prism Insurance Pvt. Ltd.** ana
 * Compared policy distribution across **Male (5,003)** and **Female (5,001)** customers, plus **Active vs. Inactive** policy split (~10.004K total policies).
 * Evaluated **Premium Amount by Policy Type** (Travel, Health, Auto, Life, Home), **Claim Amount by Age Group**, and a detailed **ClaimStatus** breakdown (Pending, Rejected, Settled).
 * Uploaded the Power BI report file (`Insurance claims, policy status & Revenue Dash...`) alongside dashboard screenshots in this repository.
+### Business Recommendations
+### Business Recommendations
 
+Based on the dashboard analysis, the following recommendations are proposed:
+
+1. **Monitor Outstanding Claims:** Review pending claims regularly to reduce processing delays and improve customer satisfaction.
+
+2. **Investigate Rejected Claims:** Analyse the reasons behind rejected claims to identify recurring issues and improve policyholder communication.
+
+3. **Strengthen Risk Assessment:** Use the claim distribution across age groups and policy types to support better underwriting and risk evaluation.
+
+4. **Review Policy Performance:** Monitor active and inactive policies to understand customer retention patterns and identify opportunities for improved policy renewal.
+
+5. **Optimise Premium Strategies:** Evaluate premium contributions across Travel, Health, Auto, Life and Home policies to support balanced pricing and sustainable revenue growth.
+
+6. **Improve Claims Management:** Regularly monitor claim amounts against coverage and premium figures to support effective financial planning and risk management.
 ### Dashboard Previews
 
 ![Prism Insurance Dashboard Page 1](./Screenshot%202026-12-25%20234420.png)
