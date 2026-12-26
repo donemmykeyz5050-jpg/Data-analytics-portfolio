@@ -1,6 +1,18 @@
 # Data Analytics Portfolio
 
 My professional data analytics projects using **SQL**, **Power BI**, and **Excel**.
+## 📌 Project Navigation
+
+Explore my data analytics projects:
+
+| Project | Tool |
+|---|---|
+| [Product Sales & Profitability](#-product-sales--profitability-dashboard-power-bi) | Power BI |
+| [Prism Insurance Dashboard](#-prism-insurance-claims-policy-status--revenue-dashboard-power-bi) | Power BI |
+| [Production Dashboard](#production-dashboard-excel) | Excel |
+| [Sales Data Analysis](#sales-data-analysis-sql-server) | SQL Server |
+
+
 
 ---
 
