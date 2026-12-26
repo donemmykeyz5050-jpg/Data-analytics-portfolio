@@ -149,10 +149,18 @@ A SQL data analysis project exploring the `[dbo].[Sales]` table to track revenue
 * **Daily Sales Trend:** Aggregates daily units and revenue by `SaleDate` to monitor sales momentum.
 * **Payment Method Analysis (Data Cleaning):** Uses `ISNULL()` to handle missing (`NULL`) payment methods as `'Unknown'` before totaling transactions and revenue.
 * **Store & Salesperson Breakdown:** Compares performance across `StoreID` and `SalespersonID` to identify top contributors.
+### Business Insights
 
+The SQL analysis explores sales performance through data querying, aggregation and filtering. It helps identify sales patterns, product performance and revenue trends that can support business decision-making.
 ### Tools Used
 * Microsoft SQL Server / SQL Server Management Studio (SSMS)
 * SQL (`SELECT`, `GROUP BY`, `ORDER BY`, `SUM`, `COUNT`, `AVG`, `ROUND`, `ISNULL`)
+### Business Recommendations
 
+1. Monitor sales performance regularly to identify trends and changes in revenue.
+2. Identify high-performing products and focus on strategies that sustain their performance.
+3. Investigate products with lower sales to understand possible causes of poor performance.
+4. Use sales trends to improve inventory planning and stock management.
+5. Apply data-driven insights to support pricing, marketing and business growth decisions.
 ### Files Included
 * `sales-analysis.sql` – Complete SQL script with comments explaining each query.
