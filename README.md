@@ -64,7 +64,6 @@ An interactive two-page Power BI dashboard for **Prism Insurance Pvt. Ltd.** ana
 * Evaluated **Premium Amount by Policy Type** (Travel, Health, Auto, Life, Home), **Claim Amount by Age Group**, and a detailed **ClaimStatus** breakdown (Pending, Rejected, Settled).
 * Uploaded the Power BI report file (`Insurance claims, policy status & Revenue Dash...`) alongside dashboard screenshots in this repository.
 ### Business Recommendations
-### Business Recommendations
 
 Based on the dashboard analysis, the following recommendations are proposed:
 
