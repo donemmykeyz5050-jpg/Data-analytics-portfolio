@@ -22,6 +22,20 @@ Explore my data analytics projects:
 An interactive Power BI dashboard analyzing product-level sales, units sold, and profitability to uncover underperforming items and support data-driven inventory and pricing decisions.
 
 ### Key Highlights
+### Business Recommendations
+### Business Recommendations
+
+Based on the analysis presented in the dashboard, the following actions are recommended:
+
+1. **Review Underperforming Products:** Investigate the bottom five products by revenue, quantity sold, and profit to understand the factors contributing to their performance.
+
+2. **Optimise Pricing Strategies:** Review product pricing and profit margins to identify opportunities to improve profitability without negatively affecting sales.
+
+3. **Improve Inventory Management:** Align stock levels with product demand to minimise excess inventory and avoid stock shortages.
+
+4. **Develop Targeted Promotions:** Consider targeted marketing campaigns and promotional offers to improve demand for underperforming products.
+
+5. **Monitor Product Profitability:** Regularly track revenue, sales volume, and profit margins to support better product and inventory decisions.
 * Identifies the **bottom 5 products** by sales revenue, quantity sold, and profit.
 * Breaks down revenue and margin gaps across the product catalog for quick executive review.
 * Built using Power BI Desktop (`product-sales-profitability-dashboard.pbix` included in this repository).
