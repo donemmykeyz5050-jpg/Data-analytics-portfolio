@@ -78,3 +78,26 @@ This project transforms raw production records into a single-view dashboard for 
 
 ## Notes
 * Screenshots and figures in this README reflect a **Qtr4** filtered view—verify exact unrounded values directly in the workbook.
+
+## Sales Data Analysis (SQL Server)
+
+A SQL data analysis project exploring the `[dbo].[Sales]` table to track revenue, units sold, daily trends, payment methods, and team performance.
+
+![SQL Sales Analysis Results 1](Screenshot%202026-12-26%20125718.png)
+
+![SQL Sales Analysis Results 2](Screenshot%202026-12-26%20125753.png)
+
+### What This Script Covers
+* **Data Preview:** Inspects raw transaction records across products, dates, stores, salespeople, and payment methods.
+* **Overall KPIs:** Calculates total transactions, total units sold, total revenue, and average order value (AOV).
+* **Product Performance:** Groups sales by `ProductID` to rank products by units sold and total revenue.
+* **Daily Sales Trend:** Aggregates daily units and revenue by `SaleDate` to monitor sales momentum.
+* **Payment Method Analysis (Data Cleaning):** Uses `ISNULL()` to handle missing (`NULL`) payment methods as `'Unknown'` before totaling transactions and revenue.
+* **Store & Salesperson Breakdown:** Compares performance across `StoreID` and `SalespersonID` to identify top contributors.
+
+### Tools Used
+* Microsoft SQL Server / SQL Server Management Studio (SSMS)
+* SQL (`SELECT`, `GROUP BY`, `ORDER BY`, `SUM`, `COUNT`, `AVG`, `ROUND`, `ISNULL`)
+
+### Files Included
+* `sales-analysis.sql` – Complete SQL script with comments explaining each query.
